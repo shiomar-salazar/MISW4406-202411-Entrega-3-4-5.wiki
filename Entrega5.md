@@ -12,3 +12,14 @@
 |  | Implementacion de Saga por Orquestacion |
 | Shiomar Alberto Salazar Castillo | Implmentacion de Rollback de Compañia por ID | 
 |  | Implementacion de Saga por Orquestacion |
+
+### Transaccion Larga Seleccionada
+**Micro de Orquestacion hace creacion de compañia, propiedades y contratos y hace rollback en caso de error.**
+
+![Orquestacion_MISW4406](https://github.com/shiomar-salazar/MISW4406-202411-Entrega-3-4-5/assets/111320185/3c5fa097-7e29-45de-8821-38d7d8f9b723)
+
+### Despliegue en la Nube
+
+### Diagramas Actualizados
+
+
