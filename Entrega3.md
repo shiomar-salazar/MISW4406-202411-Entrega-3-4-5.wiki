@@ -2,8 +2,6 @@
 
 ### Division de Actividades:
 
-## Planeación de actividades:
-
 |   Integrante                     | Entrega 3  |
 |----------------------------------|------------|
 | Jhon Fredy Guzmán Caicedo        | Definicion de ASR de Desempeño / Implementación capa de comandos microservicio Companias. |
