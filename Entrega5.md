@@ -14,9 +14,20 @@
 |  | Implementacion de Saga por Orquestacion |
 
 ### Transaccion Larga Seleccionada
-**Micro de Orquestacion hace creacion de compañia, propiedades y contratos y hace rollback en caso de error.**
+**Micro de Orquestacion hace creacion de Compañia, Propiedad para luego hacer la creacion de un nuevo Contrato y hace rollback en caso de error.**
 
-![Orquestacion_MISW4406](https://github.com/shiomar-salazar/MISW4406-202411-Entrega-3-4-5/assets/111320185/3c5fa097-7e29-45de-8821-38d7d8f9b723)
+#### Ejemplo de peticion:
+**endpoint:** "/stream" Metodo **POST**
+
+```
+{
+
+}
+```
+
+
+#### Diagrama de secuencia 
+![Orquestacion_MISW4406](https://github.com/shiomar-salazar/MISW4406-202411-Entrega-3-4-5/assets/111320185/71435e3b-bd3d-4455-8f46-276fda808646)
 
 ### Despliegue en la Nube
 
