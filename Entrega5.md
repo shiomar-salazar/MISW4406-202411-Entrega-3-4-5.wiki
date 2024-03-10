@@ -13,6 +13,11 @@
 | Shiomar Alberto Salazar Castillo | Implmentacion de Rollback de Compañia por ID | 
 |  | Implementacion de Saga por Orquestacion |
 
+> Por favor considerar que los usuarios de GitHub jhon.caicedo y stonejfg, corresponden al Compañero Jhon Fredy Guzmán Caicedo.
+
+> Por favor considerar que los usuarios de GitHub haibergalindouniandes y CommitUser-at-407747150537, corresponden al Compañero Haiber Humberto Galindo. Sanchez
+
+
 ### Transaccion Larga Seleccionada
 **Micro de Orquestacion hace creacion de Compañia, Propiedad para luego hacer la creacion de un nuevo Contrato y hace rollback en caso de error.**
 
