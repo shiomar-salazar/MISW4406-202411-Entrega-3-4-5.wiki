@@ -75,6 +75,12 @@
 ![image](https://github.com/shiomar-salazar/MISW4406-202411-Entrega-3-4-5/assets/111320185/1c42be85-f289-4b82-85ed-481a1f729300)
 
 #### Logs de Instancia
+* Logs de Instancia de Servicios de Contratos
+![image](https://github.com/shiomar-salazar/MISW4406-202411-Entrega-3-4-5/assets/111320185/64274d72-ce33-4721-aa51-d280351da0cc)
+
+* Logs de Eventos de Pulsar
+
+![image](https://github.com/shiomar-salazar/MISW4406-202411-Entrega-3-4-5/assets/111320185/a04be190-3bd2-4a25-93a0-f1cc0ff9c315)
 
 
 #### Captura de SagaLog
