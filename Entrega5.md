@@ -78,6 +78,11 @@
 
 
 #### Captura de SagaLog
+* Sagalog de Proceso Exitoso
+
+![image](https://github.com/shiomar-salazar/MISW4406-202411-Entrega-3-4-5/assets/111320185/18ef0b14-4f2a-4f22-8e8d-2ea022ab1b4e)
+
+* Sagalog de Proceso de Compensacion
 
 
 ### Video Entrega 5
