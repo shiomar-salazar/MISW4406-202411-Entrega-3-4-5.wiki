@@ -80,7 +80,5 @@
 #### Captura de SagaLog
 
 
-### Diagramas Actualizados
-
 ### Video Entrega 5
 
