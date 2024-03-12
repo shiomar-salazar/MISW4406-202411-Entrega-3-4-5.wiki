@@ -74,6 +74,11 @@
 #### Configuracion de Red
 ![image](https://github.com/shiomar-salazar/MISW4406-202411-Entrega-3-4-5/assets/111320185/1c42be85-f289-4b82-85ed-481a1f729300)
 
+#### Logs de Instancia
+
+
+#### Captura de SagaLog
+
 
 ### Diagramas Actualizados
 
