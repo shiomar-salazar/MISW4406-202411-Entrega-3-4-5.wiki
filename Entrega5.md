@@ -21,8 +21,8 @@
 ### Transaccion Larga Seleccionada
 **Micro de Orquestacion hace creacion de Compañia, Propiedad para luego hacer la creacion de un nuevo Contrato y hace rollback en caso de error.**
 
-#### Ejemplo de peticion:
-**endpoint:** "/bff/propiedad" Metodo **POST**
+#### Ejemplo de peticion para la Saga:
+**endpoint:** `/saga-contratos/crear-contrato` Metodo **POST**
 
 ```
 {
@@ -59,6 +59,10 @@
     "tipo": "Arrendamiento"
 }
 ```
+
+#### BFF Consulta de Contrato por Direccion:
+**endpoint:** `bff-propiedad/direccion?direccion="Calle 132 41-50"` Metodo **GET**
+
 
 
 #### Diagrama de secuencia 
