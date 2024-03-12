@@ -22,7 +22,7 @@
 **Micro de Orquestacion hace creacion de Compañia, Propiedad para luego hacer la creacion de un nuevo Contrato y hace rollback en caso de error.**
 
 #### Ejemplo de peticion para la Saga:
-**endpoint:** `/saga-contratos/crear-contrato` Metodo **POST**
+**endpoint:** `/bff-propiedad` Metodo **POST**
 
 ```
 {
