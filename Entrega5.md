@@ -61,7 +61,7 @@
 ```
 
 #### BFF Consulta de Contrato por Direccion:
-**endpoint:** `bff-propiedad/direccion?direccion="Calle 132 41-50"` Metodo **GET**
+**endpoint:** `bff-propiedad/direccion?direccion="calle 125"` Metodo **GET**
 
 
 
