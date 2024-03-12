@@ -62,10 +62,9 @@
 #### BFF Consulta de Contrato por Direccion:
 **endpoint:** `bff-propiedad/direccion?direccion="calle 125"` Metodo **GET**
 
-
-
 #### Diagrama de secuencia 
-![Orquestacion_MISW4406](https://github.com/shiomar-salazar/MISW4406-202411-Entrega-3-4-5/assets/111320185/71435e3b-bd3d-4455-8f46-276fda808646)
+![Orquestacion_MISW4406](https://github.com/shiomar-salazar/MISW4406-202411-Entrega-3-4-5/assets/111320185/279e24ec-34bc-49ae-a905-ec0111b3d378)
+
 
 ### Despliegue en la Nube
 
