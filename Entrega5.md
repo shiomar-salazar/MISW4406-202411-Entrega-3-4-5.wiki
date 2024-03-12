@@ -84,6 +84,7 @@
 
 * Sagalog de Proceso de Compensacion
 
+![image](https://github.com/shiomar-salazar/MISW4406-202411-Entrega-3-4-5/assets/111320185/4110f71e-2535-49b6-a252-0d40897aca60)
 
 ### Video Entrega 5
 
