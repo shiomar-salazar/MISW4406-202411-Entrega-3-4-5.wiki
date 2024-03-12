@@ -22,11 +22,41 @@
 **Micro de Orquestacion hace creacion de Compañia, Propiedad para luego hacer la creacion de un nuevo Contrato y hace rollback en caso de error.**
 
 #### Ejemplo de peticion:
-**endpoint:** "/stream" Metodo **POST**
+**endpoint:** "/bff/propiedad" Metodo **POST**
 
 ```
 {
-
+    "ciudad": "Bogota",
+    "direccion": "calle 125",
+    "documento_identidad_numero_identificacion": "10189832943",
+    "documento_identidad_tipo": "NIT",
+    "email_contacto": "pepito@gmail.com",
+    "estado": "Registrado",
+    "latitud": 4.60971,
+    "longitud": -74.08175,
+    "nombre_compania": "Starbucks 122",
+    "pais": "Colombia",
+    "representante_legal": "Pepito Peleaz",
+    "telefono_contacto": "695587569",
+    "tipo_industria": "Laboratorio",
+    "nombre_propiedad": "Bodegas las Palmas",
+    "tipo_propiedad": "Bodega",
+    "pais": "Colombia",
+    "departamento": "Cundinamarca",
+    "codigo_postal": "110110",
+    "area_lote": 500,
+    "estrato_socioeconomico": 3,
+    "valor_venta": 740000000.00,
+    "valor_arriendo_mensual": 5500000.00,
+    "moneda": "COL",
+    "propietario": "Carlos Enrique Morales",
+    "arrendatario": "Nestor Guillermo Salcedo",
+    "estado": "Activo",
+    "fecha_inicio": "2024-02-29",
+    "fecha_fin": "2028-02-29",
+    "fecha_ejecucion": "2024-02-20",
+    "monto": 12500,
+    "tipo": "Arrendamiento"
 }
 ```
 
