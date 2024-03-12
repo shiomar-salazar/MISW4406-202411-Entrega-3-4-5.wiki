@@ -68,6 +68,13 @@
 
 ### Despliegue en la Nube
 
+#### Instancia de VM
+![image](https://github.com/shiomar-salazar/MISW4406-202411-Entrega-3-4-5/assets/111320185/4314c6a7-9bc7-43db-9e7f-6a7450da8db1)
+
+#### Configuracion de Red
+![image](https://github.com/shiomar-salazar/MISW4406-202411-Entrega-3-4-5/assets/111320185/1c42be85-f289-4b82-85ed-481a1f729300)
+
+
 ### Diagramas Actualizados
 
 ### Video Entrega 5
